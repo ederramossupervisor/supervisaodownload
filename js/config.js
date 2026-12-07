@@ -64,11 +64,11 @@ const SUPERVISORS_DATA = [
     },
     {
         name: "Jonas de Vargas Pagotto",
-        schools: ["EEEFM ÁLVARO CASTELO", "EEEFM GISELA SALLOKER FAYET", "EEEFM MÁRIO BERGAMIN", "EEEM MATA FRIA"]
+        schools: ["EEEFM ÁLVARO CASTELO", "EEEFM GISELA SALLOKER FAYET", "EE MÁRIO BERGAMIN", "EEEM MATA FRIA"]
     },
     {
         name: "Julia Caroline Locatelli de Souza",
-        schools: ["EEEF IVANA CASAGRANDE SCABELO", "EEEFM JOAQUIM CAETANO DE PAIVA", "CEEFMTI ELISA PAIVA"]
+        schools: ["EE IVANA CASAGRANDE SCABELO", "EEEFM JOAQUIM CAETANO DE PAIVA", "CEEFMTI ELISA PAIVA"]
     },
     {
         name: "Kely Aparecida Lopes",
@@ -92,7 +92,7 @@ const SUPERVISORS_DATA = [
     },
     {
         name: "Zileni Anchieta do Nascimento",
-        schools: ["EEEF SEVERINO PASTE", "EEEFM SÃO JORGE", "EEEFM JOSE GIESTAS"]
+        schools: ["EE SEVERINO PASTE", "EEEFM SÃO JORGE", "EEEFM JOSE GIESTAS"]
     }
 ];
 
